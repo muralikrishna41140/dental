@@ -1,0 +1,5 @@
+{
+  "installCommand": "npm --prefix dental-harmony-launch install --no-audit --no-fund",
+  "buildCommand": "npm --prefix dental-harmony-launch run build",
+  "outputDirectory": "dental-harmony-launch/dist"
+}

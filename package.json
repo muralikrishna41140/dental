@@ -1,9 +1,11 @@
 {
   "private": true,
+  "workspaces": [
+    "dental-harmony-launch"
+  ],
   "scripts": {
-    "install:sub": "cd dental-harmony-launch && npm ci",
-    "build": "cd dental-harmony-launch && npm ci && npm run build",
-    "dev": "cd dental-harmony-launch && npm run dev",
-    "preview": "cd dental-harmony-launch && npm run preview"
+    "build": "npm run build --workspace dental-harmony-launch && node -e \"const fs=require('fs'); const path=require('path'); const source=path.join('dental-harmony-launch','dist'); const target='dist'; fs.rmSync(target,{recursive:true,force:true}); fs.cpSync(source,target,{recursive:true});\"",
+    "dev": "npm run dev --workspace dental-harmony-launch",
+    "preview": "npm run preview --workspace dental-harmony-launch"
   }
 }
