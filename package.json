@@ -1,0 +1,9 @@
+{
+  "private": true,
+  "scripts": {
+    "install:sub": "cd dental-harmony-launch && npm ci",
+    "build": "cd dental-harmony-launch && npm ci && npm run build",
+    "dev": "cd dental-harmony-launch && npm run dev",
+    "preview": "cd dental-harmony-launch && npm run preview"
+  }
+}
